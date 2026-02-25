@@ -1,0 +1,51 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+php_errors.log
+error_log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+*.local.php
+config.local.php
+
+# PHP dependencies and tool caches
+vendor/
+composer.phar
+.phpunit.result.cache
+.php-cs-fixer.cache
+
+# Frontend dependencies (if added later)
+node_modules/
+
+# Runtime / cache folders
+tmp/
+temp/
+cache/
+sessions/
+
+# Archives and backups
+*.zip
+*.tar
+*.gz
+*.bak
+
+# Optional local upload path (keep commented unless used)
+# products/uploads/
